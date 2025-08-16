@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: #2dc61c;
+}
+
+h1 {
+    color: #221ccb;
+}
+
+/* Attribute selector */
+a {
+    color: #cd3042;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #60b80da1;
+}
+
+/* Child Selector */
+ul > li {
+    font-weight: bold;
+}
+
+/* Sibling Selector */
+h1 + p {
+    background-color: #14c9d600;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* :hover Pseduo-class*/
+ul li:hover {
+    color: #a8d00bfc;
+}
+
+/* :not(selector) Pseudo-class */
+p:not(:frist-of-type) {
+    text-decoration: underline;
+}
+
+/* :nth-child(n) Pseduo-class */
+ul li:nth-child(4) {
+    background-color: #db2121;
+}
+
+/* ::before Pseduo-element */
+ul li::before {
+    content: ""
+} 
+
+/* ::after Pseudo-element */
+a::after {
+    content:""
+}
+
+/* ::first-letter Pseduo-element */
+p::first-letter {
+    font-size: 200%;
+    color: #d82cb3;
+}
